@@ -1,6 +1,6 @@
 async function loadGameAsset(file) {
     if (file !== 'index.pck') return fetch(file);
-    const parts = ["index-pack-00.bin", "index-pack-01.bin", "index-pack-02.bin", "index-pack-03.bin", "index-pack-04.bin"];
+    const parts = ["pack-365e030d4137e4c9.bin", "pack-baa08ca67000998b.bin", "pack-a88bfdccdcb4ff33.bin", "pack-2d4747a04261ec35.bin", "pack-edd6a40d29d229c0.bin"];
     let index = 0;
     let reader;
     const body = new ReadableStream({
